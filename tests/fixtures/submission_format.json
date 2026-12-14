@@ -1,0 +1,135 @@
+{
+  "required_columns": [
+    "article_id",
+    "online_name",
+    "short_description",
+    "long_description",
+    "ingredient_information",
+    "storage_instructions",
+    "variant_attributes",
+    "product_specifications",
+    "weight",
+    "dimensions",
+    "nutritional_information"
+  ],
+  "field_formats": {
+    "online_name": {
+      "type": "string",
+      "empty_value": ""
+    },
+    "short_description": {
+      "type": "string",
+      "empty_value": ""
+    },
+    "long_description": {
+      "type": "string",
+      "empty_value": ""
+    },
+    "ingredient_information": {
+      "type": "array",
+      "items": "string",
+      "empty_value": []
+    },
+    "storage_instructions": {
+      "type": "array",
+      "items": "string",
+      "empty_value": []
+    },
+    "variant_attributes": {
+      "type": "object",
+      "required_keys": [
+        "shade",
+        "flavour",
+        "fragrance",
+        "other"
+      ],
+      "value_type": "array of strings",
+      "empty_value": {
+        "shade": [],
+        "flavour": [],
+        "fragrance": [],
+        "other": []
+      }
+    },
+    "product_specifications": {
+      "type": "object",
+      "required_keys": [
+        "pack_size",
+        "application_area",
+        "packaging_type",
+        "packaging_material",
+        "other"
+      ],
+      "shape": {
+        "pack_size": {
+          "value": "string",
+          "unit": "string"
+        },
+        "application_area": "array of strings",
+        "packaging_type": "string",
+        "packaging_material": "array of strings",
+        "other": "array of objects with attribute and value strings"
+      },
+      "empty_value": {
+        "pack_size": {
+          "value": "",
+          "unit": ""
+        },
+        "application_area": [],
+        "packaging_type": "",
+        "packaging_material": [],
+        "other": []
+      }
+    },
+    "weight": {
+      "type": "object",
+      "required_keys": [
+        "value",
+        "unit"
+      ],
+      "empty_value": {
+        "value": "",
+        "unit": ""
+      }
+    },
+    "dimensions": {
+      "type": "object",
+      "required_keys": [
+        "height",
+        "width",
+        "depth",
+        "unit"
+      ],
+      "empty_value": {
+        "height": "",
+        "width": "",
+        "depth": "",
+        "unit": ""
+      }
+    },
+    "nutritional_information": {
+      "type": "object",
+      "required_keys": [
+        "serving_size",
+        "per_100g",
+        "per_serving"
+      ],
+      "shape": {
+        "serving_size": {
+          "value": "string",
+          "unit": "string"
+        },
+        "per_100g": "object with nutrient names and numeric values",
+        "per_serving": "object with nutrient names and numeric values"
+      },
+      "empty_value": {
+        "serving_size": {
+          "value": "",
+          "unit": ""
+        },
+        "per_100g": {},
+        "per_serving": {}
+      }
+    }
+  }
+}

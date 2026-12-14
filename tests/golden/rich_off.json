@@ -1,0 +1,217 @@
+{
+ "calls": [
+  {
+   "cap": 256,
+   "messages": [
+    {
+     "content": "Use only facts stated in this exact record. If absent or conflicting, leave the slot empty. Keep named ingredients in the source wording and order; never invent a full declaration. Keep shade, flavour and fragrance separate. Preserve qualifiers, quantities and units. Use and storage need supplied wording. Do not infer safety, suitability, efficacy or free-from claims. For other, use only these attributes: certification, colour, coverage, finish, hair_type, material, preparation_state, product_type, recyclable_packaging, skin_condition, skin_type, spf. Use recyclable_packaging=Yes only when the text says recyclable. Never use a sibling product, outside knowledge, or an unsupported value. Return one flat JSON object only. Use empty values when unsupported.",
+     "role": "system"
+    },
+    {
+     "content": "Example input:\nProduct Name: Candle Black Cherry 411g\nT_BRAND: Prices\nT_CATEGORY: Candles\nShort Description: A black cherry jar candle that burns for up to 150 hours in a classic jar.\nProduct Description: A sweet fragrance of black cherries. Burns for 150 hours.\nExample output:\n{\"ingredient_information\": [], \"variant_flavour\": [], \"variant_fragrance\": [\"Black Cherry\"], \"variant_other\": [], \"packaging_type\": \"Jar\", \"packaging_material\": [], \"application_area\": []}\nExample input:\nProduct Name: Teether Avocado\nT_BRAND: Nuby\nT_CATEGORY: Teething Aids\nExample output:\n{\"ingredient_information\": [], \"variant_flavour\": [], \"variant_fragrance\": [], \"variant_other\": [], \"packaging_type\": \"\", \"packaging_material\": [], \"application_area\": []}\nRecord ID (metadata only): 1001\nRecord:\nProduct Name: Fruity Yoghurt Banana 450g\nT_BRAND: Purity\ncategory_group: BABY FOOD\nT_CATEGORY: Baby Puree\nShort Description: A smooth banana yoghurt for snacks.\nProduct Description: A smooth yoghurt with fruity notes. It has a mild banana flavour.\nProduct Description Key Features: **Rich in calcium No colourants*\nProduct Description Storage: Keep refrigerated.\nSpecification Colour: Pink\nSpecification Size: 25cm\nSpecification Certifications: Halaal\nReturn only these slots: {\"ingredient_information\": [], \"variant_flavour\": [], \"variant_fragrance\": [], \"variant_other\": [], \"packaging_material\": [], \"application_area\": [], \"packaging_type\": \"\"}",
+     "role": "user"
+    }
+   ]
+  },
+  {
+   "cap": 256,
+   "messages": [
+    {
+     "content": "Use only facts stated in this exact record. If absent or conflicting, leave the slot empty. Keep named ingredients in the source wording and order; never invent a full declaration. Keep shade, flavour and fragrance separate. Preserve qualifiers, quantities and units. Use and storage need supplied wording. Do not infer safety, suitability, efficacy or free-from claims. For other, use only these attributes: certification, colour, coverage, finish, hair_type, material, preparation_state, product_type, recyclable_packaging, skin_condition, skin_type, spf. Use recyclable_packaging=Yes only when the text says recyclable. Never use a sibling product, outside knowledge, or an unsupported value. Return one flat JSON object only. Use empty values when unsupported.",
+     "role": "system"
+    },
+    {
+     "content": "Example input:\nProduct Name: Candle Black Cherry 411g\nT_BRAND: Prices\nT_CATEGORY: Candles\nShort Description: A black cherry jar candle that burns for up to 150 hours in a classic jar.\nProduct Description: A sweet fragrance of black cherries. Burns for 150 hours.\nExample output:\n{\"ingredient_information\": [], \"variant_shade\": [], \"variant_flavour\": [], \"variant_fragrance\": [\"Black Cherry\"], \"variant_other\": [], \"storage_instructions\": [], \"packaging_type\": \"Jar\", \"packaging_material\": [], \"application_area\": [], \"other\": []}\nExample input:\nProduct Name: Teether Avocado\nT_BRAND: Nuby\nT_CATEGORY: Teething Aids\nExample output:\n{\"ingredient_information\": [], \"variant_shade\": [], \"variant_flavour\": [], \"variant_fragrance\": [], \"variant_other\": [], \"storage_instructions\": [], \"packaging_type\": \"\", \"packaging_material\": [], \"application_area\": [], \"other\": []}\nRecord ID (metadata only): 1002\nRecord:\nProduct Name: Car Seat Deep Black 6.2kg\nT_BRAND: Cybex\ncategory_group: BABY HARDWARE\nT_CATEGORY: Car Seats\nProduct Description: A high-back booster seat. Width 50cm and height 61cm. Weight: 6.2 kg.\nReturn only these slots: {\"ingredient_information\": [], \"variant_shade\": [], \"variant_flavour\": [], \"variant_fragrance\": [], \"variant_other\": [], \"storage_instructions\": [], \"packaging_material\": [], \"application_area\": [], \"other\": [], \"packaging_type\": \"\"}",
+     "role": "user"
+    }
+   ]
+  },
+  {
+   "cap": 256,
+   "messages": [
+    {
+     "content": "Use only facts stated in this exact record or its pack text. If absent or conflicting, leave the slot empty. Keep named ingredients in the source wording and order; never invent a full declaration. Keep shade, flavour and fragrance separate. Preserve qualifiers, quantities and units. Use and storage need supplied wording. Do not infer safety, suitability, efficacy or free-from claims. For other, use only these attributes: certification, colour, coverage, finish, hair_type, material, preparation_state, product_type, recyclable_packaging, skin_condition, skin_type, spf. Use recyclable_packaging=Yes only when the text says recyclable. Never use a sibling product, outside knowledge, or an unsupported value. Return one flat JSON object only. Use empty values when unsupported.",
+     "role": "system"
+    },
+    {
+     "content": "Example input:\nProduct Name: Candle Black Cherry 411g\nT_BRAND: Prices\nT_CATEGORY: Candles\nShort Description: A black cherry jar candle that burns for up to 150 hours in a classic jar.\nProduct Description: A sweet fragrance of black cherries. Burns for 150 hours.\nExample output:\n{\"ingredient_information\": [], \"variant_shade\": [], \"variant_flavour\": [], \"variant_fragrance\": [\"Black Cherry\"], \"variant_other\": [], \"storage_instructions\": [], \"packaging_type\": \"Jar\", \"packaging_material\": [], \"application_area\": [], \"other\": []}\nExample input:\nProduct Name: Teether Avocado\nT_BRAND: Nuby\nT_CATEGORY: Teething Aids\nExample output:\n{\"ingredient_information\": [], \"variant_shade\": [], \"variant_flavour\": [], \"variant_fragrance\": [], \"variant_other\": [], \"storage_instructions\": [], \"packaging_type\": \"\", \"packaging_material\": [], \"application_area\": [], \"other\": []}\nRecord ID (metadata only): 1003\nRecord:\nProduct Name: Baby Oil 200ml\nT_BRAND: Peaches\ncategory_group: BABY HYGIENE\nT_CATEGORY: Oil\nPack text (transcribed from the product image; may contain reading errors):\nPEACHES\nBaby Oil\nMoisturises and conditions skin.\nMild and gentle formula that locks in moisture.\n250ml\nReturn only these slots: {\"ingredient_information\": [], \"variant_shade\": [], \"variant_flavour\": [], \"variant_fragrance\": [], \"variant_other\": [], \"storage_instructions\": [], \"packaging_material\": [], \"application_area\": [], \"other\": [], \"packaging_type\": \"\"}",
+     "role": "user"
+    }
+   ]
+  },
+  {
+   "cap": 256,
+   "messages": [
+    {
+     "content": "Use only facts stated in this exact record. If absent or conflicting, leave the slot empty. Keep named ingredients in the source wording and order; never invent a full declaration. Keep shade, flavour and fragrance separate. Preserve qualifiers, quantities and units. Use and storage need supplied wording. Do not infer safety, suitability, efficacy or free-from claims. For other, use only these attributes: certification, colour, coverage, finish, hair_type, material, preparation_state, product_type, recyclable_packaging, skin_condition, skin_type, spf. Use recyclable_packaging=Yes only when the text says recyclable. Never use a sibling product, outside knowledge, or an unsupported value. Return one flat JSON object only. Use empty values when unsupported.",
+     "role": "system"
+    },
+    {
+     "content": "Example input:\nProduct Name: Candle Black Cherry 411g\nT_BRAND: Prices\nT_CATEGORY: Candles\nShort Description: A black cherry jar candle that burns for up to 150 hours in a classic jar.\nProduct Description: A sweet fragrance of black cherries. Burns for 150 hours.\nExample output:\n{\"ingredient_information\": [], \"variant_shade\": [], \"variant_flavour\": [], \"variant_fragrance\": [\"Black Cherry\"], \"variant_other\": [], \"storage_instructions\": [], \"packaging_type\": \"Jar\", \"packaging_material\": [], \"application_area\": [], \"other\": [], \"pack_size\": {\"value\": \"411\", \"unit\": \"g\"}}\nExample input:\nProduct Name: Teether Avocado\nT_BRAND: Nuby\nT_CATEGORY: Teething Aids\nExample output:\n{\"ingredient_information\": [], \"variant_shade\": [], \"variant_flavour\": [], \"variant_fragrance\": [], \"variant_other\": [], \"storage_instructions\": [], \"packaging_type\": \"\", \"packaging_material\": [], \"application_area\": [], \"other\": [], \"pack_size\": {\"value\": \"\", \"unit\": \"\"}}\nRecord ID (metadata only): 1004\nRecord:\nProduct Name: Educational Toy Corey\nT_BRAND: John Deere\nT_CATEGORY: Educational Toys\nReturn only these slots: {\"ingredient_information\": [], \"variant_shade\": [], \"variant_flavour\": [], \"variant_fragrance\": [], \"variant_other\": [], \"storage_instructions\": [], \"packaging_material\": [], \"application_area\": [], \"other\": [], \"packaging_type\": \"\", \"pack_size\": {\"value\": \"\", \"unit\": \"\"}}",
+     "role": "user"
+    }
+   ]
+  },
+  {
+   "cap": 256,
+   "messages": [
+    {
+     "content": "Use only facts stated in this exact record. If absent or conflicting, leave the slot empty. Keep named ingredients in the source wording and order; never invent a full declaration. Keep shade, flavour and fragrance separate. Preserve qualifiers, quantities and units. Use and storage need supplied wording. Do not infer safety, suitability, efficacy or free-from claims. For other, use only these attributes: certification, colour, coverage, finish, hair_type, material, preparation_state, product_type, recyclable_packaging, skin_condition, skin_type, spf. Use recyclable_packaging=Yes only when the text says recyclable. Never use a sibling product, outside knowledge, or an unsupported value. Return one flat JSON object only. Use empty values when unsupported.",
+     "role": "system"
+    },
+    {
+     "content": "Example input:\nProduct Name: Candle Black Cherry 411g\nT_BRAND: Prices\nT_CATEGORY: Candles\nShort Description: A black cherry jar candle that burns for up to 150 hours in a classic jar.\nProduct Description: A sweet fragrance of black cherries. Burns for 150 hours.\nExample output:\n{\"variant_shade\": [], \"variant_flavour\": [], \"variant_fragrance\": [\"Black Cherry\"], \"variant_other\": [], \"storage_instructions\": [], \"packaging_type\": \"Jar\", \"packaging_material\": [], \"application_area\": [], \"other\": []}\nExample input:\nProduct Name: Teether Avocado\nT_BRAND: Nuby\nT_CATEGORY: Teething Aids\nExample output:\n{\"variant_shade\": [], \"variant_flavour\": [], \"variant_fragrance\": [], \"variant_other\": [], \"storage_instructions\": [], \"packaging_type\": \"\", \"packaging_material\": [], \"application_area\": [], \"other\": []}\nRecord ID (metadata only): 1005\nRecord:\nProduct Name: Lip Balm Rose 4,8g\nT_BRAND: Labello\nT_CATEGORY: Lip Treatments\nShort Description: A buttery balm for lips and cheeks with SPF 30 sun protection for daily use.\nProduct Description: Buildable colour from soft to intense. Gives 24-hour moisture.\nReturn only these slots: {\"variant_shade\": [], \"variant_flavour\": [], \"variant_fragrance\": [], \"variant_other\": [], \"storage_instructions\": [], \"packaging_material\": [], \"application_area\": [], \"other\": [], \"packaging_type\": \"\"}",
+     "role": "user"
+    }
+   ]
+  },
+  {
+   "cap": 320,
+   "messages": [
+    {
+     "content": "Write neutral original product copy in UK English from the supplied record and verified facts only. Keep every qualifier and exact variant. No bullets or unsupported safety, health, efficacy or free-from claims. Short: 90 to 280 characters, a concise summary. Long: 190 to 760 characters, start with the full product name. Do not repeat the short description as the opening of the long one. Return only JSON with short_description and long_description strings.",
+     "role": "system"
+    },
+    {
+     "content": "Example input:\nProduct Name: Candle Black Cherry 411g\nT_BRAND: Prices\nT_CATEGORY: Candles\nShort Description: A black cherry jar candle that burns for up to 150 hours in a classic jar.\nProduct Description: A sweet fragrance of black cherries. Burns for 150 hours.\nExample output:\n{\"short_description\": \"A black cherry jar candle.\", \"long_description\": \"Candle Black Cherry 411g is a jar candle that burns for up to 150 hours.\"}\nRecord ID (metadata only): 1001\nRecord:\nProduct Name: Fruity Yoghurt Banana 450g\nT_BRAND: Purity\ncategory_group: BABY FOOD\nT_CATEGORY: Baby Puree\nShort Description: A smooth banana yoghurt for snacks.\nProduct Description: A smooth yoghurt with fruity notes. It has a mild banana flavour.\nProduct Description Key Features: **Rich in calcium No colourants*\nProduct Description Storage: Keep refrigerated.\nSpecification Colour: Pink\nSpecification Size: 25cm\nSpecification Certifications: Halaal\nVerified facts:\n{\"online_name\": \"Fruity Yoghurt Banana 450g\", \"ingredient_information\": [\"Banana\"], \"storage_instructions\": [\"Keep refrigerated.\"], \"variant_attributes\": {\"shade\": [\"Pink\"], \"flavour\": [\"Banana\", \"fruity notes\", \"mild banana\"], \"fragrance\": [], \"other\": []}, \"product_specifications\": {\"pack_size\": {\"value\": \"450\", \"unit\": \"g\"}, \"application_area\": [], \"packaging_type\": \"\", \"packaging_material\": [], \"other\": [{\"attribute\": \"size\", \"value\": \"25cm\"}, {\"attribute\": \"certification\", \"value\": \"Halaal\"}]}, \"nutritional_information\": {\"serving_size\": {\"value\": \"\", \"unit\": \"\"}, \"per_100g\": {\"energy_kj\": 288}, \"per_serving\": {\"energy_kj\": 337}}}\nReturn {\"short_description\":\"...\",\"long_description\":\"...\"}.",
+     "role": "user"
+    }
+   ]
+  },
+  {
+   "cap": 320,
+   "messages": [
+    {
+     "content": "Write neutral original product copy in UK English from the supplied record and verified facts only. Keep every qualifier and exact variant. No bullets or unsupported safety, health, efficacy or free-from claims. Short: 90 to 280 characters, a concise summary. Long: 190 to 760 characters, start with the full product name. Do not repeat the short description as the opening of the long one. Return only JSON with short_description and long_description strings.",
+     "role": "system"
+    },
+    {
+     "content": "Example input:\nProduct Name: Candle Black Cherry 411g\nT_BRAND: Prices\nT_CATEGORY: Candles\nShort Description: A black cherry jar candle that burns for up to 150 hours in a classic jar.\nProduct Description: A sweet fragrance of black cherries. Burns for 150 hours.\nExample output:\n{\"short_description\": \"A black cherry jar candle.\", \"long_description\": \"Candle Black Cherry 411g is a jar candle that burns for up to 150 hours.\"}\nRecord ID (metadata only): 1002\nRecord:\nProduct Name: Car Seat Deep Black 6.2kg\nT_BRAND: Cybex\ncategory_group: BABY HARDWARE\nT_CATEGORY: Car Seats\nProduct Description: A high-back booster seat. Width 50cm and height 61cm. Weight: 6.2 kg.\nVerified facts:\n{\"online_name\": \"Car Seat Deep Black 6.2kg\", \"product_specifications\": {\"pack_size\": {\"value\": \"6.2\", \"unit\": \"kg\"}, \"application_area\": [], \"packaging_type\": \"\", \"packaging_material\": [], \"other\": []}}\nReturn {\"short_description\":\"...\",\"long_description\":\"...\"}.",
+     "role": "user"
+    }
+   ]
+  },
+  {
+   "cap": 320,
+   "messages": [
+    {
+     "content": "Write neutral original product copy in UK English from the supplied record and verified facts only. Keep every qualifier and exact variant. No bullets or unsupported safety, health, efficacy or free-from claims. Short: 90 to 280 characters, a concise summary. Long: 190 to 760 characters, start with the full product name. Do not repeat the short description as the opening of the long one. Return only JSON with short_description and long_description strings.",
+     "role": "system"
+    },
+    {
+     "content": "Example input:\nProduct Name: Candle Black Cherry 411g\nT_BRAND: Prices\nT_CATEGORY: Candles\nShort Description: A black cherry jar candle that burns for up to 150 hours in a classic jar.\nProduct Description: A sweet fragrance of black cherries. Burns for 150 hours.\nExample output:\n{\"short_description\": \"A black cherry jar candle.\", \"long_description\": \"Candle Black Cherry 411g is a jar candle that burns for up to 150 hours.\"}\nRecord ID (metadata only): 1005\nRecord:\nProduct Name: Lip Balm Rose 4,8g\nT_BRAND: Labello\nT_CATEGORY: Lip Treatments\nShort Description: A buttery balm for lips and cheeks with SPF 30 sun protection for daily use.\nProduct Description: Buildable colour from soft to intense. Gives 24-hour moisture.\nVerified facts:\n{\"online_name\": \"Lip Balm Rose 4,8g\", \"variant_attributes\": {\"shade\": [\"soft to intense\", \"Rose\"], \"flavour\": [], \"fragrance\": [], \"other\": []}, \"product_specifications\": {\"pack_size\": {\"value\": \"4.8\", \"unit\": \"g\"}, \"application_area\": [\"Lips\"], \"packaging_type\": \"\", \"packaging_material\": [], \"other\": []}}\nReturn {\"short_description\":\"...\",\"long_description\":\"...\"}.",
+     "role": "user"
+    }
+   ]
+  },
+  {
+   "cap": 320,
+   "messages": [
+    {
+     "content": "Write neutral original product copy in UK English from the supplied record and its pack text and verified facts only. Keep every qualifier and exact variant. No bullets or unsupported safety, health, efficacy or free-from claims. Use only claims stated in the record or its pack text. Short: 40 to 280 characters, a concise summary. Long: 90 to 760 characters, start with the full product name. Do not repeat the short description as the opening of the long one. Return only JSON with short_description and long_description strings.",
+     "role": "system"
+    },
+    {
+     "content": "Example input:\nProduct Name: Candle Black Cherry 411g\nT_BRAND: Prices\nT_CATEGORY: Candles\nShort Description: A black cherry jar candle that burns for up to 150 hours in a classic jar.\nProduct Description: A sweet fragrance of black cherries. Burns for 150 hours.\nExample output:\n{\"short_description\": \"A black cherry jar candle.\", \"long_description\": \"Candle Black Cherry 411g is a jar candle that burns for up to 150 hours.\"}\nRecord ID (metadata only): 1003\nRecord:\nProduct Name: Baby Oil 200ml\nT_BRAND: Peaches\ncategory_group: BABY HYGIENE\nT_CATEGORY: Oil\nPack text (transcribed from the product image; may contain reading errors):\nPEACHES\nBaby Oil\nMoisturises and conditions skin.\nMild and gentle formula that locks in moisture.\n250ml\nVerified facts:\n{\"online_name\": \"Baby Oil 200ml\", \"product_specifications\": {\"pack_size\": {\"value\": \"200\", \"unit\": \"ml\"}, \"application_area\": [], \"packaging_type\": \"\", \"packaging_material\": [], \"other\": []}}\nReturn {\"short_description\":\"...\",\"long_description\":\"...\"}.",
+     "role": "user"
+    }
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "article_id": "1001",
+   "dimensions": "",
+   "ingredient_information": "[\"Banana\"]",
+   "long_description": "Fruity Yoghurt Banana 450g is a product described in the record. It has a mild banana flavour and fruity notes. It is made for daily use and keeps its qualities over time in normal storage at home.",
+   "nutritional_information": "{\"serving_size\":{\"value\":\"\",\"unit\":\"\"},\"per_100g\":{\"energy_kj\":288},\"per_serving\":{\"energy_kj\":337}}",
+   "online_name": "Fruity Yoghurt Banana 450g",
+   "product_specifications": "{\"pack_size\":{\"value\":\"450\",\"unit\":\"g\"},\"application_area\":[],\"packaging_type\":\"\",\"packaging_material\":[],\"other\":[{\"attribute\":\"size\",\"value\":\"25cm\"},{\"attribute\":\"certification\",\"value\":\"Halaal\"}]}",
+   "short_description": "A smooth banana yoghurt for snacks.",
+   "storage_instructions": "[\"Keep refrigerated.\"]",
+   "variant_attributes": "{\"shade\":[\"Pink\"],\"flavour\":[\"Banana\",\"fruity notes\",\"mild banana\"],\"fragrance\":[],\"other\":[]}",
+   "weight": ""
+  },
+  {
+   "article_id": "1002",
+   "dimensions": "",
+   "ingredient_information": "",
+   "long_description": "Car Seat Deep Black 6.2kg is a product described in the record. It has a mild banana flavour and fruity notes. It is made for daily use and keeps its qualities over time in normal storage at home.",
+   "nutritional_information": "",
+   "online_name": "Car Seat Deep Black 6.2kg",
+   "product_specifications": "{\"pack_size\":{\"value\":\"6.2\",\"unit\":\"kg\"},\"application_area\":[],\"packaging_type\":\"\",\"packaging_material\":[],\"other\":[]}",
+   "short_description": "Car Seat Deep Black 6.2kg is a gentle product for everyday use at home with a smooth finish.",
+   "storage_instructions": "",
+   "variant_attributes": "",
+   "weight": ""
+  },
+  {
+   "article_id": "1003",
+   "dimensions": "",
+   "ingredient_information": "",
+   "long_description": "Baby Oil 200ml is a oil product from Peaches.",
+   "nutritional_information": "",
+   "online_name": "Baby Oil 200ml",
+   "product_specifications": "{\"pack_size\":{\"value\":\"200\",\"unit\":\"ml\"},\"application_area\":[],\"packaging_type\":\"\",\"packaging_material\":[],\"other\":[]}",
+   "short_description": "Baby Oil 200ml.",
+   "storage_instructions": "",
+   "variant_attributes": "",
+   "weight": ""
+  },
+  {
+   "article_id": "1004",
+   "dimensions": "",
+   "ingredient_information": "",
+   "long_description": "Educational Toy Corey is a educational toys product from John Deere.",
+   "nutritional_information": "",
+   "online_name": "Educational Toy Corey",
+   "product_specifications": "",
+   "short_description": "Educational Toy Corey.",
+   "storage_instructions": "",
+   "variant_attributes": "",
+   "weight": ""
+  },
+  {
+   "article_id": "1005",
+   "dimensions": "",
+   "ingredient_information": "",
+   "long_description": "Buildable colour from soft to intense. Gives 24-hour moisture.",
+   "nutritional_information": "",
+   "online_name": "Lip Balm Rose 4,8g",
+   "product_specifications": "{\"pack_size\":{\"value\":\"4.8\",\"unit\":\"g\"},\"application_area\":[\"Lips\"],\"packaging_type\":\"\",\"packaging_material\":[],\"other\":[]}",
+   "short_description": "A buttery balm for lips and cheeks with SPF 30 sun protection for daily use.",
+   "storage_instructions": "",
+   "variant_attributes": "{\"shade\":[\"soft to intense\",\"Rose\"],\"flavour\":[],\"fragrance\":[],\"other\":[]}",
+   "weight": ""
+  }
+ ],
+ "stats": {
+  "call_a": 5,
+  "call_b": 4,
+  "call_b_pack_path": 1,
+  "dropped": {
+   "application_area": 4,
+   "ingredient_information": 7,
+   "other": 8,
+   "pack_size": 1,
+   "packaging_type": 5,
+   "storage_instructions": 4,
+   "variant_flavour": 12,
+   "variant_shade": 6
+  },
+  "ingredients_dropped_no_list": 0,
+  "kept": {
+   "application_area": 1,
+   "ingredient_information": 1,
+   "variant_flavour": 3,
+   "variant_shade": 2
+  },
+  "pack_path_fallbacks": 1,
+  "pack_sentences_dropped": 4,
+  "parse_failures": {
+   "structured": 0,
+   "text": 0
+  },
+  "records_with_pack_text": 1
+ }
+}

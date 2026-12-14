@@ -1,0 +1,4 @@
+record_id,category_group,Product Name,Short Description,Product Description,Nutritional Information,Specifications,T_DEPARTMENT,T_CATEGORY,T_BMC,T_BRAND,T_ARTICLE_CATEGORY,T_WEIGHT_UNIT,VOLUME,T_VOLUME_UNIT,do_not_predict_fields
+0001,PERSONAL CARE,Example Soap 200ml,• A simple soap.,"A plain soap.
+Storage: Keep dry.",{},<table><tr><td>Packaging Type</td><td>Box</td></tr><tr><td>Weight</td><td>[MASKED]</td></tr></table>,Example,Example,Example,Example,Single article,Kilogram,8.305,Cubic decimeter,"[""ingredient_information""]"
+0002,PERSONAL CARE,,,,{},,,,,,,,,,[]

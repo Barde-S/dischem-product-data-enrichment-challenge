@@ -1,0 +1,17 @@
+data/*
+!data/raw/
+data/raw/*
+!data/raw/.gitkeep
+models/
+outputs/
+*.gguf
+*.safetensors
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+submissions/*.csv
+!submissions/.gitkeep
+.pytest_cache/
+.ruff_cache/

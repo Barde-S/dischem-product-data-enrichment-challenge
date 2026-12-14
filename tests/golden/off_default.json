@@ -1,0 +1,71 @@
+{
+  "calls": [
+    {
+      "cap": 256,
+      "messages": [
+        {
+          "role": "system",
+          "content": "Use only facts stated in this exact record. If absent or conflicting, leave the slot empty. Keep named ingredients in the source wording and order; never invent a full declaration. Keep shade, flavour and fragrance separate. Preserve qualifiers, quantities and units. Use and storage need supplied wording. Do not infer safety, suitability, efficacy or free-from claims. For other, use only these attributes: certification, colour, coverage, finish, hair_type, material, preparation_state, product_type, recyclable_packaging, skin_condition, skin_type, spf. Use recyclable_packaging=Yes only when the text says recyclable. Never use a sibling product, outside knowledge, or an unsupported value. Return one flat JSON object only. Use empty values when unsupported."
+        },
+        {
+          "role": "user",
+          "content": "\nRecord ID (metadata only): 0001\nRecord:\nProduct Name: Example Soap 200ml\nT_BRAND: Example\ncategory_group: PERSONAL CARE\nT_DEPARTMENT: Example\nT_CATEGORY: Example\nT_BMC: Example\nT_ARTICLE_CATEGORY: Single article\nShort Description: A simple soap.\nProduct Description: A plain soap.\nProduct Description Storage: Keep dry.\nSpecification Packaging Type: Box\nReturn only these slots: {\"variant_shade\": [], \"variant_flavour\": [], \"variant_fragrance\": [], \"variant_other\": [], \"packaging_material\": [], \"application_area\": [], \"other\": []}"
+        }
+      ]
+    },
+    {
+      "cap": 256,
+      "messages": [
+        {
+          "role": "system",
+          "content": "Use only facts stated in this exact record. If absent or conflicting, leave the slot empty. Keep named ingredients in the source wording and order; never invent a full declaration. Keep shade, flavour and fragrance separate. Preserve qualifiers, quantities and units. Use and storage need supplied wording. Do not infer safety, suitability, efficacy or free-from claims. For other, use only these attributes: certification, colour, coverage, finish, hair_type, material, preparation_state, product_type, recyclable_packaging, skin_condition, skin_type, spf. Use recyclable_packaging=Yes only when the text says recyclable. Never use a sibling product, outside knowledge, or an unsupported value. Return one flat JSON object only. Use empty values when unsupported."
+        },
+        {
+          "role": "user",
+          "content": "\nRecord ID (metadata only): 0002\nRecord:\ncategory_group: PERSONAL CARE\nReturn only these slots: {\"ingredient_information\": [], \"variant_shade\": [], \"variant_flavour\": [], \"variant_fragrance\": [], \"variant_other\": [], \"storage_instructions\": [], \"packaging_material\": [], \"application_area\": [], \"other\": [], \"packaging_type\": \"\", \"pack_size\": {\"value\": \"\", \"unit\": \"\"}}"
+        }
+      ]
+    },
+    {
+      "cap": 320,
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write neutral original product copy in UK English from the supplied record and verified facts only. Keep every qualifier and exact variant. No bullets or unsupported safety, health, efficacy or free-from claims. Short: 90 to 280 characters, a concise summary. Long: 190 to 760 characters, start with the full product name. Do not repeat the short description as the opening of the long one. Return only JSON with short_description and long_description strings."
+        },
+        {
+          "role": "user",
+          "content": "\nRecord ID (metadata only): 0001\nRecord:\nProduct Name: Example Soap 200ml\nT_BRAND: Example\ncategory_group: PERSONAL CARE\nT_DEPARTMENT: Example\nT_CATEGORY: Example\nT_BMC: Example\nT_ARTICLE_CATEGORY: Single article\nShort Description: A simple soap.\nProduct Description: A plain soap.\nProduct Description Storage: Keep dry.\nSpecification Packaging Type: Box\nVerified facts:\n{\"online_name\": \"Example Soap 200ml\", \"storage_instructions\": [\"Keep dry.\"], \"product_specifications\": {\"pack_size\": {\"value\": \"200\", \"unit\": \"ml\"}, \"application_area\": [], \"packaging_type\": \"Box\", \"packaging_material\": [], \"other\": []}}\nReturn {\"short_description\":\"...\",\"long_description\":\"...\"}."
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "article_id": "0001",
+      "online_name": "Example Soap 200ml",
+      "short_description": "A simple soap.",
+      "long_description": "A plain soap. Storage: Keep dry.",
+      "ingredient_information": "",
+      "storage_instructions": "[\"Keep dry.\"]",
+      "variant_attributes": "",
+      "product_specifications": "{\"pack_size\":{\"value\":\"200\",\"unit\":\"ml\"},\"application_area\":[],\"packaging_type\":\"Box\",\"packaging_material\":[],\"other\":[]}",
+      "weight": "",
+      "dimensions": "",
+      "nutritional_information": ""
+    },
+    {
+      "article_id": "0002",
+      "online_name": "",
+      "short_description": "",
+      "long_description": "",
+      "ingredient_information": "",
+      "storage_instructions": "",
+      "variant_attributes": "",
+      "product_specifications": "",
+      "weight": "",
+      "dimensions": "",
+      "nutritional_information": ""
+    }
+  ]
+}

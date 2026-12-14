@@ -1,0 +1,21 @@
+[project]
+name = "dischem-enrichment"
+version = "0.1.0"
+description = "Zindi Dis-Chem Product Data Enrichment Challenge: pipeline"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+    "pypdf>=4.2",
+    "python-docx>=1.1",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.4"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
